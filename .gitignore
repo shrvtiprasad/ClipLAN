@@ -1,0 +1,10 @@
+# Compiled class files
+*.class
+
+# Log and history files
+history.txt
+*.log
+
+# Packaging and intermediate folders
+package-input/
+dist/
